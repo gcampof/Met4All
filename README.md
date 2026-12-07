@@ -1,4 +1,21 @@
-# Met4All
+<h1 align="center">Met4All</h1>
+
+<p align="center">
+  <a href="https://doi.org/10.1093/bioinformatics/btag849"><img src="https://img.shields.io/badge/Paper-Bioinformatics%202026-blue" alt="Paper: Bioinformatics 2026"></a>
+  <a href="https://doi.org/10.5281/zenodo.23265674"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.23265674.svg" alt="Zenodo DOI"></a>
+  <a href="https://hub.docker.com/r/gcampof/methylation4all-shiny"><img src="https://img.shields.io/docker/pulls/gcampof/methylation4all-shiny" alt="Docker pulls"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green" alt="License: MIT"></a>
+</p>
+
+<p align="center"><b>DNA methylation array analysis, visualization and reporting for 450K, EPIC and EPICv2, from IDATs or beta matrices. No coding required.</b></p>
+
+<p align="center">
+  <img src="docs/graphical_abstract.png" width="800" alt="Met4All graphical abstract">
+</p>
+
+> **Published in *Bioinformatics*:** Roca C, Campo-Fernández G, Moreno-Cabrera JM, Rivera B. *Met4All: a dockerized shiny application for DNA methylation array analysis, visualization, and reporting.* Bioinformatics 2026;42(12):btag849. [doi:10.1093/bioinformatics/btag849](https://doi.org/10.1093/bioinformatics/btag849)
+
+---
 
 **Met4All** is a web-based application for DNA methylation analysis, no coding required. It runs entirely inside [Docker](https://docs.docker.com/get-docker/), so you don't need to install R, Bioconductor, or any dependencies manually. 
 
@@ -10,7 +27,7 @@ Just launch it and open your browser.
 
 ## What Met4All Can Do
 
-v accepts two types of input:
+Met4All accepts two types of input:
 
 - **Raw IDAT files**: the direct output from Illumina 450k, EPIC, or EPICv2 arrays
 - **A pre-computed beta matrix**: a table of methylation values (rows = CpG sites, columns = samples)
@@ -343,15 +360,30 @@ Built on [Rocker](https://rocker-project.org/) base images:
 - Bioconductor 3.22
 - R 4.5
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23265674.svg)](https://doi.org/10.5281/zenodo.23265674)
-
 ## Citation
 
-If you use Met4All in your research, please cite it:
+If you use Met4All in your research, please cite the article:
+
+> Roca C, Campo-Fernández G, Moreno-Cabrera JM, Rivera B. Met4All: a dockerized shiny application for DNA methylation array analysis, visualization, and reporting. *Bioinformatics* 2026;42(12):btag849. https://doi.org/10.1093/bioinformatics/btag849
+
+```bibtex
+@article{roca2026met4all,
+  title   = {Met4All: a dockerized shiny application for DNA methylation array analysis, visualization, and reporting},
+  author  = {Roca, Carla and Campo-Fern{\'a}ndez, Guillem and Moreno-Cabrera, Jos{\'e} Marcos and Rivera, Barbara},
+  journal = {Bioinformatics},
+  volume  = {42},
+  number  = {12},
+  pages   = {btag849},
+  year    = {2026},
+  doi     = {10.1093/bioinformatics/btag849}
+}
+```
+
+To cite the exact software version you used, cite the Zenodo archive as well:
 
 > Campo G, Roca C. Met4All. Zenodo. https://doi.org/10.5281/zenodo.23265674
 
-Citation metadata is available in [`CITATION.cff`](CITATION.cff), or via the "Cite this repository" button on GitHub.
+Citation metadata is also available in [`CITATION.cff`](CITATION.cff), or via the "Cite this repository" button on GitHub, which gives the article reference in APA and BibTeX.
 
 
 ## Disclaimer
