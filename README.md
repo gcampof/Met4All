@@ -10,7 +10,7 @@
 <p align="center"><b>DNA methylation array analysis, visualization and reporting for 450K, EPIC and EPICv2, from IDATs or beta matrices. No coding required.</b></p>
 
 <p align="center">
-  <img src="docs/graphical_abstract.png" width="800" alt="Met4All graphical abstract">
+  <img src="Met4All.png" width="800" alt="Met4All workflow diagram">
 </p>
 
 > **Published in *Bioinformatics*:** Roca C, Campo-Fernández G, Moreno-Cabrera JM, Rivera B. *Met4All: a dockerized shiny application for DNA methylation array analysis, visualization, and reporting.* Bioinformatics 2026;42(12):btag849. [doi:10.1093/bioinformatics/btag849](https://doi.org/10.1093/bioinformatics/btag849)
