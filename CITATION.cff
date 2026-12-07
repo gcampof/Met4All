@@ -4,12 +4,12 @@ title: "Met4All"
 abstract: "A dockerized Shiny application for DNA methylation array analysis, visualization, and reporting. It supports Illumina 450K, EPIC and EPICv2 arrays, from raw IDAT files or pre-computed beta matrices."
 type: software
 authors:
-  - family-names: Campo
-    given-names: Guillem
-    orcid: "https://orcid.org/0009-0005-0473-337X"
   - family-names: Roca
     given-names: Carla
     orcid: "https://orcid.org/0000-0003-1171-0588"
+  - family-names: Campo-Fernández
+    given-names: Guillem
+    orcid: "https://orcid.org/0009-0005-0473-337X"
 repository-code: "https://github.com/gcampof/Met4All"
 license: MIT
 keywords:
